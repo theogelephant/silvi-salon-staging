@@ -279,8 +279,8 @@ footer p{max-width:560px;margin:6px auto}
       </div>
     </div>
     <div class="hero-photo">
-      <div class="arch"><img id="heroImg" src="img/hero-red.jpg" alt="Uñas rojas clásicas de Silvi Salon"></div>
-      <div class="hero-badge"><span class="hb-star">✦</span><span><b data-es="Rojo clásico" data-en="Classic red">Rojo clásico</b><small data-es="El favorito de siempre" data-en="The all-time favorite">El favorito de siempre</small></span></div>
+      <div class="arch"><img id="heroImg" src="img/yellow.jpg" alt="Uñas amarillas almendra de Silvi Salon"></div>
+      <div class="hero-badge"><span class="hb-star">✦</span><span><b data-es="Amarillo almendra" data-en="Almond yellow">Amarillo almendra</b><small data-es="Dulce, limpio, brillo espejo" data-en="Sweet, clean, mirror shine">Dulce, limpio, brillo espejo</small></span></div>
     </div>
   </div>
 </div>
@@ -316,7 +316,7 @@ footer p{max-width:560px;margin:6px auto}
   <div class="wrap">
     <div class="kicker reveal" data-es="¿No sabes qué diseño?" data-en="Can't decide on a design?">¿No sabes qué diseño?</div>
     <h2 class="title reveal" data-es="Gira y descúbrelo" data-en="Spin and find out">Gira y descúbrelo</h2>
-    <p class="sub reveal" data-es="Cada carrete es un dedo, con fotos reales de su trabajo. Gira, fija los que te encanten y vuelve a girar el resto. Al final, reserva el set completo." data-en="Every reel is one finger, with real photos of her work. Spin, hold the ones you love, re-spin the rest. Then book the full set.">Cada carrete es un dedo, con fotos reales de su trabajo. Gira, fija los que te encanten y vuelve a girar el resto. Al final, reserva el set completo.</p>
+    <p class="sub reveal" data-es="Cada carrete es un dedo. Gira, fija los que te encanten y vuelve a girar el resto. Al final, reserva el set completo." data-en="Every reel is one finger. Spin, hold the ones you love, re-spin the rest. Then book the full set.">Cada carrete es un dedo. Gira, fija los que te encanten y vuelve a girar el resto. Al final, reserva el set completo.</p>
     <div class="slot-machine reveal">
       <div class="slot-top"><i></i><i></i><i></i><i></i><i></i></div>
       <div class="reels" id="reels"></div>
@@ -455,11 +455,11 @@ function setLang(l){
 
 /* The five real sets */
 const SETS = [
-  { key: 'red', img: 'img/hero-red.jpg', spin: 'img/spin-red.jpg', dot: '#C1272D', es: 'Rojo clásico', en: 'Classic red', des: 'El rojo que nunca falla.', den: 'The red that never fails.' },
-  { key: 'yellow', img: 'img/yellow.jpg', spin: 'img/spin-yellow.jpg', dot: '#EDBE4F', es: 'Amarillo almendra', en: 'Almond yellow', des: 'Dulce, limpio, brillo espejo.', den: 'Sweet, clean, mirror shine.' },
-  { key: 'cateye', img: 'img/cateye.jpg', spin: 'img/spin-cateye.jpg', dot: '#5B3A6E', es: 'Cat eye', en: 'Cat eye', des: 'Magnético, cambia con la luz.', den: 'Magnetic, shifts with the light.' },
-  { key: 'green', img: 'img/green.jpg', spin: 'img/spin-green.jpg', dot: '#7A8450', es: 'Verde oliva', en: 'Olive green', des: 'Con gotas que parecen rocío.', den: 'With drops like morning dew.' },
-  { key: 'caramel', img: 'img/caramel.jpg', spin: 'img/spin-caramel.jpg', dot: '#C07F3E', es: 'Caramelo otoño', en: 'Fall caramel', des: 'Cálido, como el otoño.', den: 'Warm, just like fall.' }
+  { key: 'red', img: 'img/hero-red.jpg', spin: 'img/nail-red.jpg', dot: '#C1272D', es: 'Rojo clásico', en: 'Classic red', des: 'El rojo que nunca falla.', den: 'The red that never fails.' },
+  { key: 'yellow', img: 'img/yellow.jpg', spin: 'img/nail-yellow.jpg', dot: '#EDBE4F', es: 'Amarillo almendra', en: 'Almond yellow', des: 'Dulce, limpio, brillo espejo.', den: 'Sweet, clean, mirror shine.' },
+  { key: 'cateye', img: 'img/cateye.jpg', spin: 'img/nail-cateye.jpg', dot: '#5B3A6E', es: 'Cat eye', en: 'Cat eye', des: 'Magnético, cambia con la luz.', den: 'Magnetic, shifts with the light.' },
+  { key: 'green', img: 'img/green.jpg', spin: 'img/nail-green.jpg', dot: '#7A8450', es: 'Verde oliva', en: 'Olive green', des: 'Con gotas que parecen rocío.', den: 'With drops like morning dew.' },
+  { key: 'caramel', img: 'img/caramel.jpg', spin: 'img/nail-caramel.jpg', dot: '#C07F3E', es: 'Caramelo otoño', en: 'Fall caramel', des: 'Cálido, como el otoño.', den: 'Warm, just like fall.' }
 ];
 const setName = s => LANG === 'es' ? s.es : s.en;
 const setDesc = s => LANG === 'es' ? s.des : s.den;
