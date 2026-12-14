@@ -3,9 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Silvi Salon — Uñas de lujo en Miami</title>
+<title>Silvi Salon · Nail Studio · Florida</title>
+<meta name="description" content="Silvi Salon: luxury nails, made for you. Nail studio en Florida, solo con cita. Gel, cat eye y diseños personalizados.">
+<meta name="theme-color" content="#2E2622">
+<meta property="og:title" content="Silvi Salon · Nail Studio">
+<meta property="og:description" content="Luxury nails, made for you. Solo con cita, Florida.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/hero-red.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'><g fill='none' stroke='%23C0A062' stroke-width='3' stroke-linecap='round'><path d='M31 16 C24 4, 9 3, 7 12 C5 20, 15 23, 29 21'/><path d='M29 24 C17 24, 9 29, 12 37 C15 44, 26 39, 30 30'/><path d='M33 16 C40 4, 55 3, 57 12 C59 20, 49 23, 35 21'/><path d='M35 24 C47 24, 55 29, 52 37 C49 44, 38 39, 34 30'/><path d='M32 13 L32 34'/></g></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --cream:#FAF5EF; --paper:#FFFDF9; --ink:#2E2622; --soft:#7A6A62;
@@ -19,101 +27,98 @@
   img{display:block;max-width:100%}
   a{text-decoration:none;color:inherit}
   .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  section{padding:64px 0 8px}
+  [id]{scroll-margin-top:86px}
+  h2{font-family:'DM Serif Display',serif;font-size:clamp(30px,4vw,42px);text-align:center;margin:12px 0 8px}
+  .kicker{text-align:center;color:var(--rose);font-weight:700;letter-spacing:.28em;font-size:12px;text-transform:uppercase}
+  .kicker::before,.kicker::after{content:"✦";color:var(--gold);margin:0 10px;font-size:10px;vertical-align:2px}
+  .sub{color:var(--soft);text-align:center;max-width:56ch;margin:0 auto}
+  .btn{display:inline-block;background:var(--rose);color:#fff;font-weight:600;padding:14px 28px;border-radius:999px;transition:.25s;box-shadow:0 12px 24px -12px rgba(154,85,97,.7)}
+  .btn:hover{background:var(--rose-dark);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none}
+  .btn.ghost:hover{border-color:var(--rose);color:var(--rose)}
+  .btn.small{padding:9px 20px;font-size:14px}
 
-  .banner{background:var(--ink);color:#F3E7D8;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:9px 14px}
-  .banner b{color:var(--gold);font-weight:600}
+  .banner{background:var(--ink);color:#E9DCCB;text-align:center;font-size:12.5px;padding:9px 14px;letter-spacing:.02em}
+  .banner b{color:var(--gold)}
 
-  header{position:sticky;top:0;z-index:20;background:rgba(250,245,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
-  .brand{font-family:'DM Serif Display',serif;font-size:24px;letter-spacing:.14em;white-space:nowrap}
+  header{position:sticky;top:0;z-index:50;background:rgba(250,245,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+  .brand-wrap{display:flex;align-items:center;gap:9px}
+  .brand-wrap .bfly{width:32px;height:24px;flex:none}
+  .brand{font-family:'DM Serif Display',serif;font-size:19px;letter-spacing:.1em;white-space:nowrap}
   .brand span{color:var(--rose)}
   .nav-right{display:flex;align-items:center;gap:10px}
-  .toggle{display:flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden;font-size:12.5px;font-weight:600}
-  .toggle button{border:0;background:transparent;padding:7px 13px;cursor:pointer;font:inherit;color:var(--ink)}
+  .toggle{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+  .toggle button{border:0;background:transparent;font:inherit;font-weight:700;font-size:13px;padding:7px 13px;cursor:pointer;color:var(--ink)}
   .toggle button.on{background:var(--ink);color:var(--cream)}
-  .btn{display:inline-block;background:var(--rose);color:#fff;font-weight:600;font-size:14.5px;padding:12px 22px;border-radius:999px;transition:.25s}
-  .btn:hover{background:var(--rose-dark);transform:translateY(-1px)}
-  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-  .btn.ghost:hover{background:var(--ink);color:var(--cream)}
-  .btn.small{padding:9px 17px;font-size:13.5px}
 
-  .hero{padding:64px 22px 30px;background:radial-gradient(560px 380px at 12% 8%,rgba(183,110,121,.14),transparent 70%),radial-gradient(640px 420px at 88% 30%,rgba(192,160,98,.13),transparent 70%)}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.28em;color:var(--rose);text-transform:uppercase}
-  h1{font-family:'DM Serif Display',serif;font-size:clamp(42px,6vw,68px);line-height:1.04;margin:16px 0 18px}
-  h1 em{font-style:italic;color:var(--rose)}
-  .hero p{color:var(--soft);font-size:17px;max-width:46ch}
-  .hero-cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
-  .hero-meta{margin-top:26px;font-size:13.5px;color:var(--soft);display:flex;gap:18px;flex-wrap:wrap}
-  .hero-meta b{color:var(--ink)}
-  .hero-frame{position:relative}
-  .hero-frame::after{content:"";position:absolute;inset:0;transform:translate(16px,16px);border:1.5px solid var(--gold);border-radius:230px 230px 22px 22px;z-index:-1}
-  .hero-photo{border-radius:230px 230px 22px 22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(46,38,34,.35)}
-  .hero-photo img{width:100%;height:460px;object-fit:cover}
+  /* Hero */
+  .hero{padding:52px 0 10px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{color:var(--rose);font-weight:700;letter-spacing:.3em;font-size:12px;text-transform:uppercase}
+  .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(44px,6.4vw,68px);line-height:1.04;margin:16px 0 18px}
+  .hero h1 .w{display:inline-block;opacity:0;transform:translateY(26px) scale(1.06);animation:slam .7s cubic-bezier(.16,.9,.24,1) forwards}
+  .hero h1 .w:nth-child(2){animation-delay:.14s}
+  .hero h1 .w:nth-child(3){animation-delay:.28s}
+  .hero h1 em{font-style:italic;color:var(--rose)}
+  @keyframes slam{to{opacity:1;transform:none}}
+  .hero p.lead{color:var(--soft);font-size:17px;max-width:46ch}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .hero-facts{display:flex;gap:0;margin-top:30px;border-top:1px solid var(--line);padding-top:18px;flex-wrap:wrap}
+  .hero-facts div{padding-right:22px;margin-right:22px;border-right:1px solid var(--line)}
+  .hero-facts div:last-child{border-right:0;margin-right:0;padding-right:0}
+  .hero-facts b{display:block;font-family:'DM Serif Display',serif;font-size:19px}
+  .hero-facts small{color:var(--soft);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+  .hero-photo{position:relative}
+  .hero-photo::after{content:"";position:absolute;inset:0;transform:translate(14px,14px);border:1.5px solid var(--gold);border-radius:999px 999px 24px 24px;z-index:0}
+  .hero-photo img{position:relative;z-index:1;width:100%;height:560px;object-fit:cover;object-position:center 30%;border-radius:999px 999px 24px 24px;box-shadow:0 30px 50px -28px rgba(46,38,34,.5)}
+  .hero-chip{position:absolute;z-index:2;left:-14px;bottom:34px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 18px;box-shadow:0 18px 34px -18px rgba(46,38,34,.45)}
+  .hero-chip .serif{font-size:19px;font-style:italic}
+  .hero-chip small{display:block;color:var(--soft);font-size:12px}
 
-  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:54px;overflow:hidden;white-space:nowrap;padding:13px 0}
-  .marquee div{display:inline-block;animation:mq 26s linear infinite;font-family:'DM Serif Display',serif;font-size:19px;letter-spacing:.22em;color:var(--soft)}
-  .marquee i{color:var(--gold);font-style:normal;margin:0 18px}
-  @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  /* Marquee */
+  .marquee{margin-top:56px;background:var(--ink);color:var(--cream);overflow:hidden;padding:13px 0}
+  .marquee .track{display:flex;gap:0;width:max-content;animation:mq 26s linear infinite}
+  .marquee span{font-family:'DM Serif Display',serif;font-size:17px;letter-spacing:.12em;padding:0 18px;white-space:nowrap}
+  .marquee i{color:var(--gold);font-style:normal}
+  @keyframes mq{to{transform:translateX(-50%)}}
 
-  section{padding:64px 22px 8px}
-  .kicker{font-size:12px;font-weight:600;letter-spacing:.28em;color:var(--rose);text-transform:uppercase;text-align:center}
-  .kicker::before,.kicker::after{content:"✦";color:var(--gold);margin:0 10px;font-size:11px}
-  .about .kicker::before{content:""}
-  .banner-photo{margin-top:64px;border-radius:26px;background:var(--ink);color:#FFF7EE;padding:52px 30px;text-align:center}
-  .banner-photo .bp-text{font-family:'DM Serif Display',serif;font-size:clamp(24px,3.6vw,38px)}
-  .sign{text-align:center;color:var(--ink)}
-  .sign .bfly{width:64px;height:48px;margin:0 auto 6px}
-  .sign .s-name{font-family:'DM Serif Display',serif;font-size:52px;letter-spacing:.18em;line-height:1;margin-left:.18em}
-  .sign .s-name span{color:var(--rose)}
-  .sign .s-rule{display:flex;align-items:center;gap:10px;justify-content:center;margin:14px auto 10px;width:230px}
-  .sign .s-rule::before,.sign .s-rule::after{content:"";height:1px;flex:1;background:var(--gold)}
-  .sign .s-rule i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);display:block}
-  .sign .s-sub{font-size:13px;font-weight:600;letter-spacing:.52em;margin-left:.52em;color:var(--soft);text-transform:uppercase}
-  .sign .s-tag{font-family:'DM Serif Display',serif;font-style:italic;font-size:19px;color:var(--rose);margin-top:14px}
-  .hero-sign{background:linear-gradient(165deg,#FDF8F2,#F7E3DC);border-radius:230px 230px 22px 22px;border:1px solid var(--line);height:460px;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px -30px rgba(46,38,34,.3);padding:30px}
-  .brand-wrap{display:flex;align-items:center;gap:10px}
-  .brand-wrap .bfly{width:34px;height:26px}
-  .style-tile{display:flex;flex-direction:column;justify-content:flex-end;padding:20px;aspect-ratio:1/1}
-  .style-tile .serif{font-size:25px;line-height:1.15}
-  .style-tile small{letter-spacing:.16em;font-size:11px;text-transform:uppercase;opacity:.75;margin-top:6px}
-  .st-yellow{background:linear-gradient(160deg,#F7D774,#EDBE4F);color:#4A3510}
-  .st-red{background:linear-gradient(160deg,#B3232E,#8E1B25);color:#FBEEDD}
-  .st-caramel{background:linear-gradient(160deg,#C97B3D,#A85F27);color:#FBF0DF}
-  .sign-card{background:#fff;border-radius:22px;border:1px solid var(--line);height:380px;display:flex;align-items:center;justify-content:center;padding:26px}
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .g-item{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 18px 34px -22px rgba(46,38,34,.4);aspect-ratio:1/1.15}
+  .g-item.tall{grid-row:span 2;aspect-ratio:auto}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .g-item:hover img{transform:scale(1.05)}
+  .g-cap{position:absolute;left:12px;bottom:12px;background:rgba(250,245,239,.93);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.05em;padding:6px 12px;border-radius:999px}
+  .g-quote{background:var(--ink);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:24px;border-radius:18px;aspect-ratio:1/1.15}
+  .g-quote .serif{font-size:23px;line-height:1.3;font-style:italic}
+  .g-quote small{margin-top:12px;color:var(--gold);letter-spacing:.14em;font-size:11.5px;text-transform:uppercase}
 
-  .lab-box{max-width:540px;margin:34px auto 0;text-align:center}
-  .lab-stage{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--gold);box-shadow:0 24px 44px -24px rgba(46,38,34,.4);background:radial-gradient(420px 200px at 50% 0%,rgba(255,255,255,.75),transparent 70%),linear-gradient(165deg,#FDF8F2,#F6E0D6);padding:52px 18px 46px}
-  @property --n1{syntax:'<color>';inherits:false;initial-value:#F7D774}
-  @property --n2{syntax:'<color>';inherits:false;initial-value:#EDBE4F}
-  .lab-nails{display:flex;justify-content:center;align-items:flex-start;gap:clamp(8px,2.6vw,18px)}
-  .lab-nail{--n1:#F7D774;--n2:#EDBE4F;width:clamp(46px,11.5vw,64px);height:clamp(104px,26vw,148px);border-radius:50% 50% 46% 46%/72% 72% 28% 28%;background:linear-gradient(160deg,var(--n1),var(--n2));border:1px solid rgba(46,38,34,.1);box-shadow:inset 0 -12px 16px rgba(0,0,0,.16),inset 0 8px 12px rgba(255,255,255,.5),0 16px 24px -14px rgba(46,38,34,.45);position:relative;transition:--n1 .55s ease,--n2 .55s ease}
-  .lab-nail::after{content:"";position:absolute;left:17%;top:6%;width:24%;height:54%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,255,255,0));filter:blur(1px)}
-  .lab-nail:nth-child(1){transform:rotate(-10deg) translateY(16px)}
-  .lab-nail:nth-child(2){transform:rotate(-5deg) translateY(4px)}
-  .lab-nail:nth-child(3){transform:translateY(-2px)}
-  .lab-nail:nth-child(4){transform:rotate(5deg) translateY(4px)}
-  .lab-nail:nth-child(5){transform:rotate(10deg) translateY(16px)}
-  .lab-shadow{width:72%;height:18px;margin:28px auto 0;border-radius:50%;background:radial-gradient(50% 50% at 50% 50%,rgba(46,38,34,.22),transparent 70%)}
-  .lab-name{font-family:'DM Serif Display',serif;font-size:27px;margin-top:18px}
-  .swatches{display:flex;gap:14px;justify-content:center;margin-top:14px;flex-wrap:wrap}
-  .swatch{border:2px solid transparent;background:none;cursor:pointer;text-align:center;font:inherit;padding:6px 4px;border-radius:16px}
-  .swatch .dot{display:block;width:44px;height:44px;border-radius:50%;margin:0 auto 6px;border:1px solid rgba(46,38,34,.18);box-shadow:inset 0 -6px 10px rgba(0,0,0,.15), inset 0 5px 7px rgba(255,255,255,.4)}
-  .swatch small{display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;color:var(--soft);max-width:76px}
-  .swatch.on{border-color:var(--gold);background:#fff}
-  .swatch.on small{color:var(--ink)}
+  /* Tone picker */
+  .tones{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:34px}
+  .tone{display:flex;flex-direction:column;border:2px solid var(--line);background:var(--paper);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;padding:0;transition:.25s}
+  .tone img{flex:none}
+  .tone img{width:100%;height:130px;object-fit:cover}
+  .tone .t-body{padding:12px 14px 14px}
+  .tone .t-dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;border:1px solid rgba(46,38,34,.2)}
+  .tone b{font-family:'DM Serif Display',serif;font-weight:400;font-size:17px}
+  .tone small{display:block;color:var(--soft);font-size:12px;margin-top:2px}
+  .tone.on{border-color:var(--gold);box-shadow:0 16px 30px -18px rgba(46,38,34,.45);transform:translateY(-3px)}
+  .tone-cta{text-align:center;margin-top:26px}
 
-  .slot-machine{max-width:640px;margin:34px auto 0;background:linear-gradient(170deg,#FFFDF9,#F9E9E2);border:1px solid var(--gold);border-radius:26px;padding:26px 22px 30px;box-shadow:0 24px 44px -24px rgba(46,38,34,.35);position:relative}
+  /* Spin machine */
+  .slot-machine{max-width:660px;margin:34px auto 0;background:linear-gradient(170deg,#FFFDF9,#F9E9E2);border:1px solid var(--gold);border-radius:26px;padding:26px 22px 30px;box-shadow:0 24px 44px -24px rgba(46,38,34,.35);position:relative}
   .slot-top{display:flex;justify-content:center;gap:7px;margin-bottom:18px}
   .slot-top i{width:9px;height:9px;border-radius:50%;background:var(--gold);opacity:.55}
   .slot-top i:nth-child(2){background:var(--rose);opacity:.8}
   .reels{display:flex;gap:10px;justify-content:center}
-  .reel{width:96px;text-align:center;cursor:pointer}
-  .reel-window{height:128px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:16px;position:relative;box-shadow:inset 0 10px 14px -10px rgba(46,38,34,.25), inset 0 -10px 14px -10px rgba(46,38,34,.25)}
+  .reel{width:104px;text-align:center;cursor:pointer}
+  .reel-window{height:132px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:16px;position:relative;box-shadow:inset 0 10px 14px -10px rgba(46,38,34,.25), inset 0 -10px 14px -10px rgba(46,38,34,.25)}
   .reel-strip{transition-property:transform;transition-timing-function:cubic-bezier(.12,.65,.08,1)}
-  .reel-cell{height:128px;display:flex;align-items:center;justify-content:center}
-  .nail{width:50px;height:94px;border-radius:50% 50% 46% 46%/72% 72% 28% 28%;box-shadow:inset 0 -8px 12px rgba(0,0,0,.18), inset 0 6px 8px rgba(255,255,255,.35);border:1px solid rgba(46,38,34,.12)}
-  .reel .hold-tag{margin-top:8px;font-size:10.5px;font-weight:600;letter-spacing:.18em;color:var(--soft);text-transform:uppercase}
+  .reel-cell{height:132px}
+  .reel-cell img{width:100%;height:100%;object-fit:cover}
+  .reel .hold-tag{margin-top:8px;font-size:10.5px;font-weight:600;letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
   .reel.locked .reel-window{outline:2px solid var(--gold);outline-offset:2px}
   .reel.locked .hold-tag{color:var(--rose)}
   .lever{position:absolute;right:-24px;top:64px;width:20px;height:120px;background:linear-gradient(90deg,#A8823F,var(--gold),#A8823F);border-radius:10px;cursor:pointer;transition:transform .3s;transform-origin:top center}
@@ -122,77 +127,69 @@
   .slot-actions{margin-top:22px;text-align:center}
   .slot-result{margin-top:16px;color:var(--soft);font-size:14.5px;min-height:22px;text-align:center}
   .slot-result b{color:var(--ink)}
-  @media (max-width:820px){ .lever{display:none} .reel{width:62px} .reel-window,.reel-cell{height:104px} .nail{width:37px;height:70px} }
-  h2{font-family:'DM Serif Display',serif;font-size:clamp(30px,4vw,42px);text-align:center;margin:12px 0 8px}
-  .sub{color:var(--soft);text-align:center;max-width:56ch;margin:0 auto}
 
-  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
-  .g-item{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 18px 34px -22px rgba(46,38,34,.4)}
-  .g-item{aspect-ratio:1/1}
-  .g-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
-  .g-follow{background:linear-gradient(160deg,#F3D9CF,#EFC9C0);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:22px;text-align:center}
-  .g-follow img{width:86px;height:86px;object-fit:contain;background:#fff;border-radius:50%;padding:8px}
-  .g-follow .serif{font-size:21px;line-height:1.2}
-  .g-follow small{color:var(--rose-dark);font-weight:600;letter-spacing:.05em}
-  .g-item:hover img{transform:scale(1.05)}
-  .g-cap{position:absolute;left:12px;bottom:12px;background:rgba(250,245,239,.92);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.06em;padding:6px 12px;border-radius:999px}
-  .g-quote{background:var(--ink);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:24px;aspect-ratio:1/1}
-  .g-quote .serif{font-size:24px;line-height:1.25}
-  .g-quote small{margin-top:12px;color:var(--gold);letter-spacing:.14em;font-size:11.5px;text-transform:uppercase}
-
+  /* Services */
   .svc-band{background:linear-gradient(160deg,#F8E9E4,#FBF1E7);border:1px solid var(--line);border-radius:26px;padding:14px 26px 8px;margin-top:34px}
-  .services{margin-top:6px}
   .svc{display:grid;grid-template-columns:1fr auto;gap:8px 22px;padding:20px 18px;margin:12px 0;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 22px -18px rgba(46,38,34,.35);align-items:baseline}
-  .svc h3{font-family:'DM Serif Display',serif;font-size:23px}
+  .svc h3{font-family:'DM Serif Display',serif;font-size:23px;font-weight:400}
   .svc p{color:var(--soft);font-size:14.5px;max-width:62ch}
   .price{font-family:'DM Serif Display',serif;font-size:21px;color:var(--rose);white-space:nowrap}
   .price small{display:block;font-family:'Inter',sans-serif;font-size:11px;color:var(--soft);letter-spacing:.08em;text-transform:uppercase;text-align:right}
   .note{text-align:center;color:var(--soft);font-size:13px;margin-top:16px}
 
-  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;margin-top:10px}
-  .about-photo{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center}
-  .about-photo img{width:100%;height:380px;object-fit:contain;padding:30px}
+  /* About */
+  .about{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:center;margin-top:36px}
+  .about-photo{border-radius:22px;overflow:hidden;box-shadow:0 24px 44px -26px rgba(46,38,34,.5)}
+  .about-photo img{width:100%;height:430px;object-fit:cover}
   .about h2{text-align:left}
   .about .kicker{text-align:left}
+  .about .kicker::after{display:none}
   .about p{color:var(--soft);margin-top:12px}
-  .sig{font-family:'DM Serif Display',serif;font-style:italic;font-size:21px;color:var(--rose);margin-top:18px}
+  .sig{font-family:'DM Serif Display',serif;font-style:italic;font-size:22px;color:var(--rose);margin-top:18px}
 
+  /* Steps + CTA */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
   .step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
   .step .n{font-family:'DM Serif Display',serif;font-size:34px;color:var(--gold)}
-  .step h3{font-family:'DM Serif Display',serif;font-size:20px;margin:8px 0 6px}
+  .step h3{font-family:'DM Serif Display',serif;font-size:20px;font-weight:400;margin:8px 0 6px}
   .step p{color:var(--soft);font-size:14.5px}
-
   .cta-band{margin:70px 0 0;background:var(--ink);color:var(--cream);border-radius:26px;padding:52px 30px;text-align:center}
   .cta-band h2{color:var(--cream)}
   .cta-band p{color:#CBB9A6;max-width:52ch;margin:10px auto 26px}
-
-  footer{padding:44px 0 54px;text-align:center;color:var(--soft);font-size:13.5px}
+  footer{padding:44px 0 90px;text-align:center;color:var(--soft);font-size:13.5px}
   footer .brand{color:var(--ink)}
   footer a{color:var(--rose);font-weight:600}
-
+  footer .policies{margin-top:10px;font-size:12px}
+  .mobile-bar{display:none}
   .reveal{opacity:0;transform:translateY(22px);transition:.7s ease}
   .reveal.in{opacity:1;transform:none}
 
-  @media (max-width:820px){
+  @media (max-width:860px){
+    .hero-facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+    .hero-facts div{padding-right:0;margin-right:0;border-right:0}
+    .hero-facts b{font-size:16.5px;line-height:1.25}
+    .hero-facts small{font-size:10.5px}
     .hero-grid,.about{grid-template-columns:1fr}
-    .hero{padding-top:40px}
-    .hero-frame::after{transform:translate(8px,10px)}
-    .hero-photo img{height:330px}
-    .hero-sign{height:400px}
+    .hero{padding-top:34px}
+    .hero-photo img{height:430px}
+    .hero-chip{left:8px}
     .gallery{grid-template-columns:repeat(2,1fr)}
+    .g-item.tall{grid-row:span 1;aspect-ratio:1/1.15}
+    .tones{grid-template-columns:repeat(2,1fr)}
+    .tones .tone:last-child{grid-column:span 2}
     .steps{grid-template-columns:1fr}
-    .brand{font-size:17px;letter-spacing:.08em}
-    .brand-wrap{gap:7px}
-    .brand-wrap .bfly{width:27px;height:21px}
-    .nav{gap:8px}
-    .nav-right{gap:7px}
-    .toggle button{padding:6px 10px}
-    .btn.small{padding:8px 13px}
-    .eyebrow{letter-spacing:.18em}
-    .swatches{gap:6px}
-    .swatch .dot{width:38px;height:38px}
-    .swatch small{max-width:68px}
+    .lever{display:none}
+    .reel{width:62px}
+    .reel-window,.reel-cell{height:104px}
+    .brand{font-size:17px}
+    .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(46,38,34,.97);padding:12px 16px calc(12px + env(safe-area-inset-bottom));gap:10px}
+    .mobile-bar a{flex:1;text-align:center;background:var(--rose);color:#fff;font-weight:700;padding:13px;border-radius:999px;font-size:15px}
+    .mobile-bar a.alt{background:transparent;border:1.5px solid var(--gold);color:var(--gold)}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hero h1 .w{animation:none;opacity:1;transform:none}
+    .marquee .track{animation:none}
+    .reveal{opacity:1;transform:none;transition:none}
   }
 </style>
 </head>
@@ -210,87 +207,57 @@
   </div>
 </header>
 
-<div class="wrap hero">
-  <div class="hero-grid">
+<div class="hero">
+  <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow" data-es="Miami, Florida · Solo con cita" data-en="Miami, Florida · By appointment only">Miami, Florida · Solo con cita</div>
-      <h1 data-es="Uñas de lujo, <em>hechas para ti.</em>" data-en="Luxury nails, <em>made for you.</em>">Uñas de lujo, <em>hechas para ti.</em></h1>
-      <p data-es="Elegancia en cada detalle. Sets en gel, efecto cat eye y diseños personalizados, en un espacio pensado para consentirte."
-         data-en="Elegance in every detail. Gel sets, cat eye effects and custom designs, in a space made to pamper you.">Elegancia en cada detalle. Sets en gel, efecto cat eye y diseños personalizados, en un espacio pensado para consentirte.</p>
+      <div class="eyebrow" data-es="Nail Studio · Florida" data-en="Nail Studio · Florida">Nail Studio · Florida</div>
+      <h1><span class="w" data-es="Uñas" data-en="Nails">Uñas</span> <span class="w" data-es="que" data-en="that">que</span> <span class="w"><em data-es="enamoran." data-en="turn heads.">enamoran.</em></span></h1>
+      <p class="lead" data-es="Elegancia en cada detalle. Sets en gel, efecto cat eye y diseños hechos a tu estilo, con calma y solo con cita." data-en="Elegance in every detail. Gel sets, cat eye effects and designs made to your style, unhurried and by appointment only.">Elegancia en cada detalle. Sets en gel, efecto cat eye y diseños hechos a tu estilo, con calma y solo con cita.</p>
       <div class="hero-cta">
-        <a class="btn" href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Agenda tu cita" data-en="Book your appointment">Agenda tu cita</a>
-        <a class="btn ghost" href="#servicios" data-es="Ver servicios" data-en="See services">Ver servicios</a>
+        <a class="btn" href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar mi cita" data-en="Book my appointment">Reservar mi cita</a>
+        <a class="btn ghost" href="#trabajo" data-es="Ver mi trabajo" data-en="See my work">Ver mi trabajo</a>
       </div>
-      <div class="hero-meta">
-        <span><b data-es="Gel" data-en="Gel">Gel</b> · Cat Eye · <b data-es="Diseño" data-en="Design">Diseño</b></span>
-        <span data-es="Respuesta el mismo día" data-en="Same-day replies">Respuesta el mismo día</span>
+      <div class="hero-facts">
+        <div><b data-es="Solo con cita" data-en="By appointment">Solo con cita</b><small data-es="Sin filas, sin prisa" data-en="No lines, no rush">Sin filas, sin prisa</small></div>
+        <div><b>Florida</b><small data-es="Miami y alrededores" data-en="Miami and nearby">Miami y alrededores</small></div>
+        <div><b data-es="Mismo día" data-en="Same day">Mismo día</b><small data-es="Respuesta por DM" data-en="Replies by DM">Respuesta por DM</small></div>
       </div>
     </div>
-    <div class="hero-frame"><div class="hero-sign"><div class="sign"><svg class="bfly" viewBox="0 0 64 48" fill="none" stroke="#C0A062" stroke-width="2.2" stroke-linecap="round"><path d="M31 16 C24 4, 9 3, 7 12 C5 20, 15 23, 29 21"/><path d="M29 24 C17 24, 9 29, 12 37 C15 44, 26 39, 30 30"/><path d="M33 16 C40 4, 55 3, 57 12 C59 20, 49 23, 35 21"/><path d="M35 24 C47 24, 55 29, 52 37 C49 44, 38 39, 34 30"/><path d="M32 13 L32 34"/><circle cx="32" cy="10" r="2.4"/><path d="M31 8 C29 4, 26 2, 23 2"/><path d="M33 8 C35 4, 38 2, 41 2"/></svg><div class="s-name">SILVI<br><span>SALON</span></div><div class="s-rule"><i></i></div><div class="s-sub">Nail Studio</div><div class="s-tag">Luxury nails, made for you.</div></div></div></div>
+    <div class="hero-photo">
+      <img src="img/hero-red.jpg" alt="Set rojo clásico de Silvi Salon">
+      <div class="hero-chip"><span class="serif" data-es="Rojo clásico" data-en="Classic red">Rojo clásico</span><small data-es="El favorito de siempre" data-en="The all-time favorite">El favorito de siempre</small></div>
+    </div>
   </div>
 </div>
 
-<div class="marquee"><div id="mq"></div></div>
+<div class="marquee"><div class="track" id="mq"></div></div>
 
-<section class="wrap reveal">
+<section class="wrap reveal" id="trabajo">
   <div class="kicker" data-es="Mi trabajo" data-en="My work">Mi trabajo</div>
-  <h2 data-es="Diseños que enamoran" data-en="Designs to fall for">Diseños que enamoran</h2>
-  <p class="sub" data-es="Cada set se diseña contigo: tu estilo, tus colores, tu momento." data-en="Every set is designed with you: your style, your colors, your moment.">Cada set se diseña contigo: tu estilo, tus colores, tu momento.</p>
+  <h2 data-es="Trabajo real, clientas reales" data-en="Real work, real clients">Trabajo real, clientas reales</h2>
+  <p class="sub" data-es="Cada foto es un set de verdad, hecho en este estudio. El tuyo puede ser el próximo." data-en="Every photo is a real set, done in this studio. Yours can be next.">Cada foto es un set de verdad, hecho en este estudio. El tuyo puede ser el próximo.</p>
   <div class="gallery">
-    <div class="g-item style-tile st-yellow"><span class="serif" data-es="Amarillo almendra" data-en="Almond yellow">Amarillo almendra</span><small data-es="Set en gel" data-en="Gel set">Set en gel</small></div>
-    <div class="g-item style-tile st-red"><span class="serif" data-es="Rojo clásico" data-en="Classic red">Rojo clásico</span><small data-es="Set en gel" data-en="Gel set">Set en gel</small></div>
-    <div class="g-item style-tile st-caramel"><span class="serif" data-es="Tonos de otoño" data-en="Fall tones">Tonos de otoño</span><small data-es="Set de temporada" data-en="Seasonal set">Set de temporada</small></div>
+    <div class="g-item tall"><img src="img/hero-red.jpg" alt="Uñas rojas clásicas"><span class="g-cap" data-es="Rojo clásico" data-en="Classic red">Rojo clásico</span></div>
+    <div class="g-item"><img src="img/yellow.jpg" alt="Uñas amarillo almendra"><span class="g-cap" data-es="Amarillo almendra" data-en="Almond yellow">Amarillo almendra</span></div>
+    <div class="g-item"><img src="img/cateye.jpg" alt="Efecto cat eye"><span class="g-cap">Cat eye</span></div>
+    <div class="g-item"><img src="img/green.jpg" alt="Uñas verde oliva con gotas"><span class="g-cap" data-es="Verde oliva" data-en="Olive green">Verde oliva</span></div>
+    <div class="g-item"><img src="img/caramel.jpg" alt="Uñas caramelo de otoño"><span class="g-cap" data-es="Caramelo otoño" data-en="Fall caramel">Caramelo otoño</span></div>
     <div class="g-quote"><div class="serif" data-es="“Deja tus manitos en mis manos.”" data-en="“Leave your little hands in my hands.”">“Deja tus manitos en mis manos.”</div><small>Silvi Salon</small></div>
   </div>
 </section>
 
-<section class="wrap reveal">
-  <div class="kicker" data-es="Laboratorio de tonos" data-en="Shade lab">Laboratorio de tonos</div>
-  <h2 data-es="Prueba un tono" data-en="Try a shade">Prueba un tono</h2>
-  <p class="sub" data-es="Toca un color y mira cómo se ve puesto. Sin compromiso, solo para enamorarte." data-en="Tap a color and see how it looks on. No commitment, just fall in love with it.">Toca un color y mira cómo se ve puesto. Sin compromiso, solo para enamorarte.</p>
-  <div class="lab-box">
-    <div class="lab-stage"><div class="lab-nails"><div class="lab-nail"></div><div class="lab-nail"></div><div class="lab-nail"></div><div class="lab-nail"></div><div class="lab-nail"></div></div><div class="lab-shadow"></div></div>
-    <div class="lab-name" id="labName">Amarillo almendra</div>
-    <div class="swatches" id="swatches"></div>
-    <div style="margin-top:20px"><a class="btn" href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este tono" data-en="Book this shade">Reservar este tono</a></div>
-  </div>
+<section class="wrap reveal" id="tonos">
+  <div class="kicker" data-es="Elige tu tono" data-en="Pick your shade">Elige tu tono</div>
+  <h2 data-es="Tonos que ya enamoraron" data-en="Shades they already loved">Tonos que ya enamoraron</h2>
+  <p class="sub" data-es="Toca el tono que te guste y reserva directo con ese color elegido." data-en="Tap the shade you like and book with that color already picked.">Toca el tono que te guste y reserva directo con ese color elegido.</p>
+  <div class="tones" id="tones"></div>
+  <div class="tone-cta"><a class="btn" id="toneBook" href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener">Reservar: Rojo clásico</a></div>
 </section>
 
-<section class="wrap reveal" id="servicios">
-  <div class="kicker" data-es="Servicios" data-en="Services">Servicios</div>
-  <h2 data-es="Servicios y precios" data-en="Services and prices">Servicios y precios</h2>
-  <div class="svc-band"><div class="services">
-    <div class="svc"><div><h3 data-es="Set en gel" data-en="Gel set">Set en gel</h3><p data-es="Base perfecta, brillo espejo y el largo que amas. El clásico que nunca falla." data-en="A perfect base, mirror shine and the length you love. The classic that never fails.">Base perfecta, brillo espejo y el largo que amas. El clásico que nunca falla.</p></div><div class="price">$45<small data-es="desde" data-en="from">desde</small></div></div>
-    <div class="svc"><div><h3 data-es="Efecto cat eye" data-en="Cat eye effect">Efecto cat eye</h3><p data-es="El efecto magnético que cambia con la luz. Profundidad y brillo en cada uña." data-en="The magnetic effect that shifts with the light. Depth and shine on every nail.">El efecto magnético que cambia con la luz. Profundidad y brillo en cada uña.</p></div><div class="price">$55<small data-es="desde" data-en="from">desde</small></div></div>
-    <div class="svc"><div><h3 data-es="Diseño personalizado" data-en="Custom design">Diseño personalizado</h3><p data-es="Trae tu idea o elige de mis diseños. Colores, detalles y arte a tu estilo." data-en="Bring your idea or pick from my designs. Colors, details and art in your style.">Trae tu idea o elige de mis diseños. Colores, detalles y arte a tu estilo.</p></div><div class="price">$60<small data-es="desde" data-en="from">desde</small></div></div>
-    <div class="svc"><div><h3 data-es="Set de temporada" data-en="Seasonal set">Set de temporada</h3><p data-es="Los tonos del momento: otoño, Navidad, primavera. Siempre algo nuevo para lucir." data-en="The shades of the moment: fall, Christmas, spring. Always something new to show off.">Los tonos del momento: otoño, Navidad, primavera. Siempre algo nuevo para lucir.</p></div><div class="price">$50<small data-es="desde" data-en="from">desde</small></div></div>
-  </div></div>
-  <p class="note" data-es="Precios de muestra para este diseño de ejemplo. Los precios finales se confirman al reservar." data-en="Sample prices for this example design. Final prices are confirmed when you book.">Precios de muestra para este diseño de ejemplo. Los precios finales se confirman al reservar.</p>
-</section>
-
-<section class="wrap reveal">
-  <div class="about">
-    <div class="sign-card"><div class="sign"><svg class="bfly" viewBox="0 0 64 48" fill="none" stroke="#C0A062" stroke-width="2.2" stroke-linecap="round"><path d="M31 16 C24 4, 9 3, 7 12 C5 20, 15 23, 29 21"/><path d="M29 24 C17 24, 9 29, 12 37 C15 44, 26 39, 30 30"/><path d="M33 16 C40 4, 55 3, 57 12 C59 20, 49 23, 35 21"/><path d="M35 24 C47 24, 55 29, 52 37 C49 44, 38 39, 34 30"/><path d="M32 13 L32 34"/><circle cx="32" cy="10" r="2.4"/><path d="M31 8 C29 4, 26 2, 23 2"/><path d="M33 8 C35 4, 38 2, 41 2"/></svg><div class="s-name" style="font-size:40px">SILVI<br><span>SALON</span></div><div class="s-rule"><i></i></div><div class="s-sub">Nail Studio</div></div></div>
-    <div>
-      <div class="kicker" data-es="Mi historia" data-en="My story">Mi historia</div>
-      <h2 data-es="Un sueño hecho con mis manos" data-en="A dream made with my hands">Un sueño hecho con mis manos</h2>
-      <p data-es="Silvi Salon nació de una ilusión que poco a poco se convirtió en un sueño: crear con mis manos, aprender, crecer y hacer que cada mujer se sienta aún más bonita y especial."
-         data-en="Silvi Salon was born from a hope that slowly became a dream: to create with my hands, to learn, to grow, and to make every woman feel even more beautiful and special.">Silvi Salon nació de una ilusión que poco a poco se convirtió en un sueño: crear con mis manos, aprender, crecer y hacer que cada mujer se sienta aún más bonita y especial.</p>
-      <p data-es="Aquí cada cita es un momento para ti: sin prisa, con detalle y con mucho cariño."
-         data-en="Here every appointment is a moment for you: unhurried, detailed, and made with love.">Aquí cada cita es un momento para ti: sin prisa, con detalle y con mucho cariño.</p>
-      <div class="sig">— Silvi</div>
-    </div>
-  </div>
-</section>
-
-<div class="wrap">
-  <div class="banner-photo reveal"><div class="bp-text" data-es="“Unas uñas que se roban todas las miradas.”" data-en="“Nails that steal every glance.”">“Unas uñas que se roban todas las miradas.”</div></div>
-</div>
-
-<section class="wrap reveal">
-  <div class="kicker" data-es="¿Sin ideas?" data-en="Out of ideas?">¿Sin ideas?</div>
-  <h2 data-es="¿No sabes qué diseño? Gira." data-en="Can't pick a design? Spin.">¿No sabes qué diseño? Gira.</h2>
-  <p class="sub" data-es="Gira la máquina y descubre tu set. Toca un dedo para quedártelo y vuelve a girar los demás." data-en="Spin the machine and discover your set. Tap a finger to keep it and re-spin the rest.">Gira la máquina y descubre tu set. Toca un dedo para quedártelo y vuelve a girar los demás.</p>
+<section class="wrap reveal" id="gira">
+  <div class="kicker" data-es="¿No sabes qué diseño?" data-en="Can't pick a design?">¿No sabes qué diseño?</div>
+  <h2 data-es="Gira y descúbrelo" data-en="Spin and find out">Gira y descúbrelo</h2>
+  <p class="sub" data-es="Cada carrete es un dedo. Gira, fija los que te encanten y vuelve a girar el resto. Al final, reserva el set completo." data-en="Every reel is one finger. Spin, hold the ones you love, re-spin the rest. Then book the full set.">Cada carrete es un dedo. Gira, fija los que te encanten y vuelve a girar el resto. Al final, reserva el set completo.</p>
   <div class="slot-machine" id="slotMachine">
     <div class="slot-top"><i></i><i></i><i></i><i></i><i></i></div>
     <div class="lever" id="lever" title="Spin"></div>
@@ -301,126 +268,153 @@
   </div>
 </section>
 
-<section class="wrap reveal">
-  <div class="kicker" data-es="Reservas" data-en="Booking">Reservas</div>
-  <h2 data-es="Así de fácil es tu cita" data-en="Booking is this easy">Así de fácil es tu cita</h2>
+<section class="wrap reveal" id="servicios">
+  <div class="kicker" data-es="Servicios" data-en="Services">Servicios</div>
+  <h2 data-es="Servicios y precios" data-en="Services and prices">Servicios y precios</h2>
+  <div class="svc-band">
+    <div class="svc"><div><h3 data-es="Set en gel" data-en="Gel set">Set en gel</h3><p data-es="Base perfecta, brillo espejo y el largo que amas. El clásico que nunca falla." data-en="A perfect base, mirror shine and the length you love. The classic that never fails.">Base perfecta, brillo espejo y el largo que amas. El clásico que nunca falla.</p></div><div class="price">$45<small data-es="desde" data-en="from">desde</small></div></div>
+    <div class="svc"><div><h3 data-es="Efecto cat eye" data-en="Cat eye effect">Efecto cat eye</h3><p data-es="El efecto magnético que cambia con la luz. Profundidad y brillo en cada uña." data-en="The magnetic effect that shifts with the light. Depth and shine on every nail.">El efecto magnético que cambia con la luz. Profundidad y brillo en cada uña.</p></div><div class="price">$55<small data-es="desde" data-en="from">desde</small></div></div>
+    <div class="svc"><div><h3 data-es="Diseño personalizado" data-en="Custom design">Diseño personalizado</h3><p data-es="Trae tu idea o elige del portafolio. Arte a mano alzada, hecho para ti." data-en="Bring your idea or pick from the portfolio. Hand-painted art, made for you.">Trae tu idea o elige del portafolio. Arte a mano alzada, hecho para ti.</p></div><div class="price">$60<small data-es="desde" data-en="from">desde</small></div></div>
+    <div class="svc"><div><h3 data-es="Set de temporada" data-en="Seasonal set">Set de temporada</h3><p data-es="Los colores del momento: otoño, fiestas, verano. Pregunta por el de esta temporada." data-en="The colors of the moment: fall, holidays, summer. Ask about this season's set.">Los colores del momento: otoño, fiestas, verano. Pregunta por el de esta temporada.</p></div><div class="price">$50<small data-es="desde" data-en="from">desde</small></div></div>
+  </div>
+  <p class="note" data-es="Precios de muestra. El precio final se confirma al reservar, según largo y diseño." data-en="Sample prices. The final price is confirmed when you book, by length and design.">Precios de muestra. El precio final se confirma al reservar, según largo y diseño.</p>
+</section>
+
+<section class="wrap reveal" id="sobre">
+  <div class="about">
+    <div class="about-photo"><img src="img/cateye.jpg" alt="Set cat eye hecho por Silvi Salon"></div>
+    <div>
+      <div class="kicker" data-es="Sobre Silvi" data-en="About Silvi">Sobre Silvi</div>
+      <h2 data-es="Un espacio que nace de una ilusión" data-en="A studio born from a dream">Un espacio que nace de una ilusión</h2>
+      <p data-es="Silvi Salon nace de una ilusión sencilla: que cada mujer salga con las manos más bonitas de lo que llegó, y con una sonrisa igual de grande. Aquí no hay prisa ni filas. Solo tu cita, tu momento y un trabajo hecho con amor." data-en="Silvi Salon was born from a simple dream: that every woman leaves with prettier hands than she came in with, and a smile just as big. No rush, no lines here. Just your appointment, your moment, and work done with love.">Silvi Salon nace de una ilusión sencilla: que cada mujer salga con las manos más bonitas de lo que llegó, y con una sonrisa igual de grande. Aquí no hay prisa ni filas. Solo tu cita, tu momento y un trabajo hecho con amor.</p>
+      <p data-es="Desde sets para el día a día hasta el set especial para consentir a mamá, cada diseño se piensa contigo." data-en="From everyday sets to the special set made to spoil mom, every design is planned with you.">Desde sets para el día a día hasta el set especial para consentir a mamá, cada diseño se piensa contigo.</p>
+      <div class="sig" data-es="Deja tus manitos en mis manos." data-en="Leave your little hands in my hands.">Deja tus manitos en mis manos.</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap reveal" id="reservar">
+  <div class="kicker" data-es="Cómo reservar" data-en="How to book">Cómo reservar</div>
+  <h2 data-es="Reservar es así de fácil" data-en="Booking is this easy">Reservar es así de fácil</h2>
   <div class="steps">
-    <div class="step"><div class="n">1</div><h3 data-es="Elige tu diseño" data-en="Pick your design">Elige tu diseño</h3><p data-es="Mira la galería y guarda el set que te enamore." data-en="Browse the gallery and save the set you love.">Mira la galería y guarda el set que te enamore.</p></div>
-    <div class="step"><div class="n">2</div><h3 data-es="Escríbeme" data-en="Message me">Escríbeme</h3><p data-es="Toca el botón y agenda por Instagram o WhatsApp. Te confirmo el mismo día." data-en="Tap the button and book on Instagram or WhatsApp. I confirm the same day.">Toca el botón y agenda por Instagram o WhatsApp. Te confirmo el mismo día.</p></div>
-    <div class="step"><div class="n">3</div><h3 data-es="Luce tus uñas" data-en="Show them off">Luce tus uñas</h3><p data-es="Ven a tu cita, relájate y sal con unas manos que se roban todas las miradas." data-en="Come to your appointment, relax, and leave with hands that turn heads.">Ven a tu cita, relájate y sal con unas manos que se roban todas las miradas.</p></div>
+    <div class="step"><div class="n">1</div><h3 data-es="Elige tu diseño" data-en="Pick your design">Elige tu diseño</h3><p data-es="Mira el trabajo real, elige un tono o gira la máquina y guarda tu set." data-en="Browse the real work, pick a shade or spin the machine and save your set.">Mira el trabajo real, elige un tono o gira la máquina y guarda tu set.</p></div>
+    <div class="step"><div class="n">2</div><h3 data-es="Escríbeme por Instagram" data-en="Message me on Instagram">Escríbeme por Instagram</h3><p data-es="Un DM a @silvisalon.studio con tu diseño y tu día ideal. Respuesta el mismo día." data-en="One DM to @silvisalon.studio with your design and your ideal day. Same-day reply.">Un DM a @silvisalon.studio con tu diseño y tu día ideal. Respuesta el mismo día.</p></div>
+    <div class="step"><div class="n">3</div><h3 data-es="Ven y enamórate" data-en="Come and fall in love">Ven y enamórate</h3><p data-es="Tu cita es solo tuya. Sin filas, sin prisa, con cafecito si el día lo pide." data-en="Your appointment is yours alone. No lines, no rush, with a little coffee if the day calls for it.">Tu cita es solo tuya. Sin filas, sin prisa, con cafecito si el día lo pide.</p></div>
   </div>
   <div class="cta-band">
-    <h2 data-es="¿Lista para tus uñas nuevas?" data-en="Ready for your new nails?">¿Lista para tus uñas nuevas?</h2>
-    <p data-es="Las citas se llenan rápido. Escríbeme hoy y aparta tu lugar." data-en="Appointments fill fast. Message me today and save your spot.">Las citas se llenan rápido. Escríbeme hoy y aparta tu lugar.</p>
-    <a class="btn" href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Agenda tu cita" data-en="Book your appointment">Agenda tu cita</a>
+    <h2 data-es="¿Lista para tu próximo set?" data-en="Ready for your next set?">¿Lista para tu próximo set?</h2>
+    <p data-es="Escríbeme hoy y apartamos tu cita. Los espacios de la semana vuelan." data-en="Message me today and we will hold your spot. This week's spaces go fast.">Escríbeme hoy y apartamos tu cita. Los espacios de la semana vuelan.</p>
+    <a class="btn" href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar por Instagram" data-en="Book on Instagram">Reservar por Instagram</a>
   </div>
 </section>
 
 <footer>
-  <div class="brand">SILVI <span>SALON</span></div>
-  <p style="margin-top:10px" data-es="Miami, Florida · Solo con cita" data-en="Miami, Florida · By appointment only">Miami, Florida · Solo con cita</p>
-  <p style="margin-top:6px">Instagram: <a href="https://www.instagram.com/silvisalon.studio" target="_blank" rel="noopener">@silvisalon.studio</a></p>
-  <p style="margin-top:14px;font-size:12px" data-es="Diseño de ejemplo por Seba Sites" data-en="Example design by Seba Sites">Diseño de ejemplo por Seba Sites</p>
+  <div class="wrap">
+    <div class="brand">SILVI <span>SALON</span></div>
+    <div data-es="Nail Studio · Florida · Solo con cita" data-en="Nail Studio · Florida · By appointment only">Nail Studio · Florida · Solo con cita</div>
+    <div style="margin-top:8px"><a href="https://www.instagram.com/silvisalon.studio" target="_blank" rel="noopener">@silvisalon.studio</a></div>
+    <div class="policies" data-es="Términos · Facturación · Privacidad · Políticas actualizadas en diciembre de 2026. Este sitio no garantiza resultados específicos de negocio." data-en="Terms · Billing · Privacy · Policies last updated December 2026. This site does not guarantee specific business results.">Términos · Facturación · Privacidad · Políticas actualizadas en diciembre de 2026. Este sitio no garantiza resultados específicos de negocio.</div>
+  </div>
 </footer>
 
+<div class="mobile-bar">
+  <a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar cita" data-en="Book now">Reservar cita</a>
+  <a class="alt" href="#trabajo" data-es="Ver trabajo" data-en="See work">Ver trabajo</a>
+</div>
+
 <script>
-  const MQ = "GEL ✦ CAT EYE ✦ DISEÑO ✦ LUJO ✦ MIAMI ✦ SOLO CON CITA ✦ ";
-  document.getElementById('mq').textContent = MQ.repeat(4);
-  function setLang(l){
-    document.querySelectorAll('[data-es]').forEach(el=>{ el.innerHTML = el.getAttribute('data-'+l); });
-    document.getElementById('btn-es').classList.toggle('on', l==='es');
-    document.getElementById('btn-en').classList.toggle('on', l==='en');
-    document.documentElement.lang = l;
-  }
-  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); }),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
   let LANG = 'es';
-  const _setLang = setLang;
-  setLang = function(l){ LANG = l; _setLang(l); if (window.__rerender) window.__rerender(); };
+  const BOOK_URL = 'https://ig.me/m/silvisalon.studio';
 
-  /* ---------- Shade lab ---------- */
-  const SHADES = [
-    { es:'Amarillo almendra', en:'Almond yellow', c1:'#F7D774', c2:'#EDBE4F', dot:'linear-gradient(160deg,#F7D774,#EDBE4F)' },
-    { es:'Rojo clásico', en:'Classic red', c1:'#B3202C', c2:'#D43A47', dot:'linear-gradient(160deg,#B3202C,#D43A47)' },
-    { es:'Verde oliva', en:'Olive green', c1:'#6B7248', c2:'#87925E', dot:'linear-gradient(160deg,#6B7248,#87925E)' },
-    { es:'Caramelo otoño', en:'Fall caramel', c1:'#B06A2C', c2:'#C98343', dot:'linear-gradient(160deg,#B06A2C,#C98343)' }
-  ];
-  const labName = document.getElementById('labName');
-  const swWrap = document.getElementById('swatches');
-  let curShade = 0;
-  SHADES.forEach((s, i) => {
-    const b = document.createElement('button');
-    b.className = 'swatch' + (i === 0 ? ' on' : '');
-    b.innerHTML = '<span class="dot" style="background:' + s.dot + '"></span><small>' + s[LANG] + '</small>';
-    b.onclick = () => pickShade(i);
-    swWrap.appendChild(b);
-  });
-  function shadeName(i){ return SHADES[i][LANG]; }
-  function markSwatches(){ [...swWrap.children].forEach((b, i) => { b.classList.toggle('on', i === curShade); b.querySelector('small').textContent = shadeName(i); }); }
-
-  const labNails = document.querySelectorAll('.lab-nail');
-  function applyShade(i){
-    labNails.forEach(n => { n.style.setProperty('--n1', SHADES[i].c1); n.style.setProperty('--n2', SHADES[i].c2); });
+  /* Marquee */
+  const MQ = { es: ['Set en gel','Cat eye','Diseño a mano','Solo con cita','Florida','Respuesta el mismo día'], en: ['Gel sets','Cat eye','Hand-painted design','By appointment only','Florida','Same-day replies'] };
+  function fillMarquee(){
+    const items = MQ[LANG].map(t => '<span>' + t + '</span><i>✦</i>').join('');
+    document.getElementById('mq').innerHTML = '<div style="display:flex">' + items + '</div><div style="display:flex">' + items + '</div>';
   }
-  function pickShade(i){
-    if (i === curShade) return;
-    curShade = i;
-    labName.textContent = shadeName(i); markSwatches(); applyShade(i);
-  }
-  applyShade(0);
 
-  /* ---------- Slot machine ---------- */
-  const DESIGNS = [
-    { es:'Rojo clásico', en:'Classic red', bg:'linear-gradient(160deg,#C1272D,#8E1B25)' },
-    { es:'Amarillo almendra', en:'Almond yellow', bg:'linear-gradient(160deg,#F6D365,#E9B949)' },
-    { es:'Caramelo', en:'Caramel', bg:'linear-gradient(160deg,#C97B3D,#A85F27)' },
-    { es:'Verde oliva', en:'Olive', bg:'linear-gradient(160deg,#7A8450,#5B6636)' },
-    { es:'Rosa suave', en:'Soft pink', bg:'linear-gradient(160deg,#F2C4CE,#E39CAD)' },
-    { es:'Francés', en:'French', bg:'linear-gradient(180deg,#F3D9CF 0 58%,#FFFDF9 58% 100%)' },
-    { es:'Cat eye', en:'Cat eye', bg:'linear-gradient(115deg,#5A2A35 18%,#C98A96 42%,#3E1F27 62%,#8A4B58 100%)' },
-    { es:'Dorado', en:'Gold glitter', bg:'radial-gradient(circle at 30% 28%,#FFE9A8 2.5px,rgba(255,233,168,0) 4px) 0 0/16px 16px, linear-gradient(160deg,#D9B96A,#B08D3E)' }
+  /* Language toggle: swaps every data-es / data-en element */
+  function setLang(l){
+    LANG = l;
+    document.querySelectorAll('[data-es]').forEach(el => { const v = el.getAttribute('data-' + l); if (v !== null) el.innerHTML = v; });
+    document.getElementById('btn-es').classList.toggle('on', l === 'es');
+    document.getElementById('btn-en').classList.toggle('on', l === 'en');
+    document.documentElement.lang = l;
+    fillMarquee();
+    if (window.__rerender) window.__rerender();
+  }
+
+  /* Reveal on scroll */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* The five real sets */
+  const SETS = [
+    { img: 'img/hero-red.jpg', dot: '#C1272D', es: 'Rojo clásico', en: 'Classic red', des: 'El rojo que nunca falla.', den: 'The red that never fails.' },
+    { img: 'img/yellow.jpg', dot: '#EDBE4F', es: 'Amarillo almendra', en: 'Almond yellow', des: 'Dulce, limpio, brillo espejo.', den: 'Sweet, clean, mirror shine.' },
+    { img: 'img/cateye.jpg', dot: '#5B3A6E', es: 'Cat eye', en: 'Cat eye', des: 'Magnético, cambia con la luz.', den: 'Magnetic, shifts with the light.' },
+    { img: 'img/green.jpg', dot: '#7A8450', es: 'Verde oliva', en: 'Olive green', des: 'Con gotas que parecen rocío.', den: 'With drops like morning dew.' },
+    { img: 'img/caramel.jpg', dot: '#C07F3E', es: 'Caramelo otoño', en: 'Fall caramel', des: 'Cálido, como el otoño.', den: 'Warm, just like fall.' }
   ];
+  const setName = s => LANG === 'es' ? s.es : s.en;
+  const setDesc = s => LANG === 'es' ? s.des : s.den;
+
+  /* Tone picker */
+  const tonesEl = document.getElementById('tones');
+  const toneBook = document.getElementById('toneBook');
+  let curTone = 0;
+  function renderTones(){
+    tonesEl.innerHTML = '';
+    SETS.forEach((s, i) => {
+      const b = document.createElement('button');
+      b.className = 'tone' + (i === curTone ? ' on' : '');
+      b.innerHTML = '<img src="' + s.img + '" alt="' + setName(s) + '"><div class="t-body"><span class="t-dot" style="background:' + s.dot + '"></span><b>' + setName(s) + '</b><small>' + setDesc(s) + '</small></div>';
+      b.onclick = () => { curTone = i; renderTones(); };
+      tonesEl.appendChild(b);
+    });
+    toneBook.textContent = (LANG === 'es' ? 'Reservar: ' : 'Book: ') + setName(SETS[curTone]);
+  }
+
+  /* Spin machine with real photos */
+  const N = SETS.length;
   const reelsEl = document.getElementById('reels');
   const slotResult = document.getElementById('slotResult');
   const slotBook = document.getElementById('slotBook');
-  const REPS = 3, N = DESIGNS.length;
+  const lever = document.getElementById('lever');
   const reels = [];
-  for (let r = 0; r < 5; r++) {
-    const reel = document.createElement('div');
-    reel.className = 'reel';
-    const win = document.createElement('div'); win.className = 'reel-window';
-    const strip = document.createElement('div'); strip.className = 'reel-strip';
-    for (let k = 0; k < REPS * N; k++) {
-      const cell = document.createElement('div'); cell.className = 'reel-cell';
-      const nail = document.createElement('div'); nail.className = 'nail'; nail.style.background = DESIGNS[k % N].bg;
-      cell.appendChild(nail); strip.appendChild(cell);
+  function cellH(){ return window.innerWidth <= 860 ? 104 : 132; }
+  function buildReels(){
+    reelsEl.innerHTML = ''; reels.length = 0;
+    for (let r = 0; r < 5; r++) {
+      const reel = document.createElement('div');
+      reel.className = 'reel';
+      let cells = '';
+      for (let k = 0; k < 3; k++) SETS.forEach(s => { cells += '<div class="reel-cell"><img src="' + s.img + '" alt="' + s.es + '"></div>'; });
+      reel.innerHTML = '<div class="reel-window"><div class="reel-strip">' + cells + '</div></div><div class="hold-tag"></div>';
+      reelsEl.appendChild(reel);
+      const st = { el: reel, strip: reel.querySelector('.reel-strip'), idx: r % N, locked: false };
+      reels.push(st);
+      reel.onclick = () => { if (spinning) return; st.locked = !st.locked; markReel(st); };
     }
-    win.appendChild(strip); reel.appendChild(win);
-    const tag = document.createElement('div'); tag.className = 'hold-tag'; reel.appendChild(tag);
-    reel.onclick = () => { state.locked = !state.locked; reel.classList.toggle('locked', state.locked); renderTags(); };
-    reelsEl.appendChild(reel);
-    const state = { idx: r % N, locked: false, strip, reel };
-    reels.push(state);
+    reels.forEach(st => { setStrip(st, N + st.idx, false, 0); markReel(st); });
   }
-  function cellH(){ return reels[0].reel.querySelector('.reel-window').clientHeight; }
-  function setStrip(st, pos, animate, dur){
-    st.strip.style.transitionDuration = animate ? dur + 's' : '0s';
+  function setStrip(st, pos, anim, dur){
+    st.strip.style.transitionDuration = anim ? dur + 's' : '0s';
     st.strip.style.transform = 'translateY(' + (-pos * cellH()) + 'px)';
   }
-  function renderTags(){
-    reels.forEach(st => { st.reel.querySelector('.hold-tag').textContent = st.locked ? (LANG === 'es' ? '✦ Fijo' : '✦ Held') : (LANG === 'es' ? 'Toca para fijar' : 'Tap to hold'); });
+  function markReel(st){
+    st.el.classList.toggle('locked', st.locked);
+    st.el.querySelector('.hold-tag').textContent = st.locked ? (LANG === 'es' ? '✦ Fijo' : '✦ Held') : (LANG === 'es' ? 'Toca para fijar' : 'Tap to hold');
   }
   function renderResult(){
-    const names = reels.map(st => DESIGNS[st.idx][LANG]).join(' · ');
-    slotResult.innerHTML = '<b>' + (LANG === 'es' ? 'Tu set: ' : 'Your set: ') + '</b>' + names;
+    const names = reels.map(st => setName(SETS[st.idx]));
+    slotResult.innerHTML = (LANG === 'es' ? 'Tu set: ' : 'Your set: ') + '<b>' + names.join(' · ') + '</b>';
   }
-  function layoutReels(){ reels.forEach(st => setStrip(st, N + st.idx, false, 0)); }
   let spinning = false;
   function spin(){
     if (spinning) return;
-    spinning = true; slotBook.style.display = 'none';
-    const lever = document.getElementById('lever');
+    if (reels.every(st => st.locked)) { slotResult.textContent = LANG === 'es' ? 'Todos fijos. Toca un carrete para soltarlo.' : 'All held. Tap a reel to release it.'; return; }
+    spinning = true; slotBook.style.display = 'none'; slotResult.textContent = '';
     lever.classList.add('pulled'); setTimeout(() => lever.classList.remove('pulled'), 380);
     let maxDur = 0;
     reels.forEach((st, r) => {
@@ -435,10 +429,11 @@
     setTimeout(() => { spinning = false; renderResult(); slotBook.style.display = 'block'; }, maxDur * 1000 + 120);
   }
   document.getElementById('spinBtn').onclick = spin;
-  document.getElementById('lever').onclick = spin;
-  window.__rerender = function(){ markSwatches(); labName.textContent = shadeName(curShade); renderTags(); if (slotBook.style.display === 'block') renderResult(); };
-  renderTags(); layoutReels();
-  window.addEventListener('resize', layoutReels);
+  lever.onclick = spin;
+
+  window.__rerender = function(){ renderTones(); reels.forEach(markReel); if (slotBook.style.display === 'block') renderResult(); };
+  fillMarquee(); renderTones(); buildReels();
+  window.addEventListener('resize', () => reels.forEach(st => setStrip(st, N + st.idx, false, 0)));
 </script>
 </body>
 </html>
