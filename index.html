@@ -140,34 +140,6 @@
   .g-quote .serif{font-size:24px;line-height:1.25}
   .g-quote small{margin-top:12px;color:var(--gold);letter-spacing:.14em;font-size:11.5px;text-transform:uppercase}
 
-  /* Rolling portfolio: vertical scroll drives the row sideways */
-  .roll-sec{position:relative;height:340vh}
-  .roll-sticky{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-  .roll-viewport{overflow:hidden;margin-top:28px}
-  .roll-track{display:flex;gap:18px;padding:8px 5vw 16px;width:max-content;will-change:transform}
-  .set-card{width:min(300px,76vw);flex:none;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 18px 34px -22px rgba(46,38,34,.4)}
-  .set-visual{height:200px;display:flex;align-items:flex-end;justify-content:center;gap:9px;position:relative;overflow:hidden}
-  .set-visual .nail{width:44px;height:128px;border-radius:50% 50% 46% 46%/64% 64% 30% 30%;margin-bottom:-34px;flex:none}
-  .set-visual .nail:nth-child(1){transform:rotate(-7deg)}
-  .set-visual .nail:nth-child(2){height:142px}
-  .set-visual .nail:nth-child(3){transform:rotate(7deg)}
-  .set-tag{position:absolute;top:12px;left:12px;background:rgba(250,245,239,.92);color:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:.14em;padding:6px 11px;border-radius:999px;text-transform:uppercase}
-  .set-body{padding:16px 18px 18px}
-  .set-body h3{font-family:'DM Serif Display',serif;font-style:italic;font-weight:400;font-size:22px}
-  .set-body p{color:var(--soft);font-size:13.5px;margin-top:4px;line-height:1.5}
-  .set-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px;font-size:11.5px;letter-spacing:.08em;color:var(--soft);text-transform:uppercase}
-  .set-meta a{color:var(--rose);font-weight:700;text-decoration:none;white-space:nowrap}
-  .roll-meta{display:flex;align-items:center;gap:16px;margin-top:8px}
-  .roll-count{font-family:'DM Serif Display',serif;font-size:17px;white-space:nowrap}
-  .roll-bar{flex:1;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
-  .roll-bar i{display:block;height:100%;width:0;background:var(--gold)}
-  .roll-hint{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
-  @media (prefers-reduced-motion: reduce){
-    .roll-sec{height:auto}
-    .roll-sticky{position:static;height:auto;padding:60px 0}
-    .roll-viewport{overflow-x:auto}
-  }
-
   .svc-band{background:linear-gradient(160deg,#F8E9E4,#FBF1E7);border:1px solid var(--line);border-radius:26px;padding:14px 26px 8px;margin-top:34px}
   .services{margin-top:6px}
   .svc{display:grid;grid-template-columns:1fr auto;gap:8px 22px;padding:20px 18px;margin:12px 0;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 22px -18px rgba(46,38,34,.35);align-items:baseline}
@@ -260,58 +232,15 @@
 
 <div class="marquee"><div id="mq"></div></div>
 
-<section class="roll-sec" id="portafolio">
-  <div class="roll-sticky">
-    <div class="wrap">
-      <div class="kicker" style="text-align:center" data-es="Portafolio" data-en="Portfolio">Portafolio</div>
-      <h2 data-es="Cada set, único." data-en="Every set, its own.">Cada set, único.</h2>
-      <p class="sub" data-es="Sigue bajando y la colección se mueve. Toca un diseño para reservarlo ya elegido." data-en="Keep scrolling and the collection moves. Tap a look to book it with the design already picked.">Sigue bajando y la colección se mueve. Toca un diseño para reservarlo ya elegido.</p>
-    </div>
-    <div class="roll-viewport">
-      <div class="roll-track" id="rollTrack">
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#FBF3D9,#F6E7BC)"><span class="set-tag" data-es="Gel" data-en="Gel">Gel</span><div class="nail" style="background:linear-gradient(160deg,#F7D774,#EDBE4F)"></div><div class="nail" style="background:linear-gradient(160deg,#F7D774,#EDBE4F)"></div><div class="nail" style="background:linear-gradient(160deg,#F7D774,#EDBE4F)"></div></div>
-          <div class="set-body"><h3 data-es="Amarillo almendra" data-en="Almond yellow">Amarillo almendra</h3><p data-es="Almendra suave en amarillo mantequilla. Dulce, limpio y con brillo espejo." data-en="Soft almond in butter yellow. Sweet, clean and mirror shiny.">Almendra suave en amarillo mantequilla. Dulce, limpio y con brillo espejo.</p>
-          <div class="set-meta"><span data-es="2 hrs · desde $45" data-en="2 hrs · from $45">2 hrs · desde $45</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#F9E3E1,#F3CFC9)"><span class="set-tag" data-es="Clásico" data-en="Classic">Clásico</span><div class="nail" style="background:linear-gradient(160deg,#D43A47,#B3202C)"></div><div class="nail" style="background:linear-gradient(160deg,#D43A47,#B3202C)"></div><div class="nail" style="background:linear-gradient(160deg,#D43A47,#B3202C)"></div></div>
-          <div class="set-body"><h3 data-es="Rojo clásico" data-en="Classic red">Rojo clásico</h3><p data-es="El rojo que nunca falla. Elegante hoy, mañana y siempre." data-en="The red that never fails. Elegant today, tomorrow and always.">El rojo que nunca falla. Elegante hoy, mañana y siempre.</p>
-          <div class="set-meta"><span data-es="2 hrs · desde $45" data-en="2 hrs · from $45">2 hrs · desde $45</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#FAEDE8,#F5DCD2)"><span class="set-tag" data-es="Francesa" data-en="French">Francesa</span><div class="nail" style="background:linear-gradient(180deg,#FFFFFF 0 20%,#F3D9CF 21%)"></div><div class="nail" style="background:linear-gradient(180deg,#FFFFFF 0 20%,#F3D9CF 21%)"></div><div class="nail" style="background:linear-gradient(180deg,#FFFFFF 0 20%,#F3D9CF 21%)"></div></div>
-          <div class="set-body"><h3 data-es="Francesa rosa" data-en="Pink french">Francesa rosa</h3><p data-es="Base rosada con la línea blanca perfecta. Limpia y femenina." data-en="Pink base with the perfect white line. Clean and feminine.">Base rosada con la línea blanca perfecta. Limpia y femenina.</p>
-          <div class="set-meta"><span data-es="2 hrs · desde $45" data-en="2 hrs · from $45">2 hrs · desde $45</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#EFE6EE,#E2D2E2)"><span class="set-tag">Cat eye</span><div class="nail" style="background:linear-gradient(115deg,#3E2A3C,#7A4A6B 45%,#3E2A3C)"></div><div class="nail" style="background:linear-gradient(115deg,#3E2A3C,#7A4A6B 45%,#3E2A3C)"></div><div class="nail" style="background:linear-gradient(115deg,#3E2A3C,#7A4A6B 45%,#3E2A3C)"></div></div>
-          <div class="set-body"><h3 data-es="Ojo de gato" data-en="Cat eye">Ojo de gato</h3><p data-es="El efecto magnético que cambia con la luz. Profundidad en cada uña." data-en="The magnetic effect that shifts with the light. Depth on every nail.">El efecto magnético que cambia con la luz. Profundidad en cada uña.</p>
-          <div class="set-meta"><span data-es="2.5 hrs · desde $55" data-en="2.5 hrs · from $55">2.5 hrs · desde $55</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#EDF0E2,#DDE3C8)"><span class="set-tag" data-es="Temporada" data-en="Seasonal">Temporada</span><div class="nail" style="background:linear-gradient(160deg,#87925E,#6B7248)"></div><div class="nail" style="background:linear-gradient(160deg,#87925E,#6B7248)"></div><div class="nail" style="background:linear-gradient(160deg,#87925E,#6B7248)"></div></div>
-          <div class="set-body"><h3 data-es="Verde oliva" data-en="Olive green">Verde oliva</h3><p data-es="Verde oliva suave, el favorito silencioso de la temporada." data-en="Soft olive green, the quiet favorite of the season.">Verde oliva suave, el favorito silencioso de la temporada.</p>
-          <div class="set-meta"><span data-es="2 hrs · desde $50" data-en="2 hrs · from $50">2 hrs · desde $50</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#F7EBDC,#EFDBC0)"><span class="set-tag" data-es="Temporada" data-en="Seasonal">Temporada</span><div class="nail" style="background:linear-gradient(160deg,#C98343,#B06A2C)"></div><div class="nail" style="background:linear-gradient(160deg,#C98343,#B06A2C)"></div><div class="nail" style="background:linear-gradient(160deg,#C98343,#B06A2C)"></div></div>
-          <div class="set-body"><h3 data-es="Caramelo otoño" data-en="Fall caramel">Caramelo otoño</h3><p data-es="Caramelo cálido con brillo dorado. Otoño en tus manos." data-en="Warm caramel with a golden shine. Fall on your hands.">Caramelo cálido con brillo dorado. Otoño en tus manos.</p>
-          <div class="set-meta"><span data-es="2 hrs · desde $50" data-en="2 hrs · from $50">2 hrs · desde $50</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#F6EEDC,#EDDFC0)"><span class="set-tag" data-es="Brillo" data-en="Glitter">Brillo</span><div class="nail" style="background:repeating-linear-gradient(115deg,#C0A062 0 6px,#D9BC7E 6px 12px,#A8823F 12px 18px)"></div><div class="nail" style="background:repeating-linear-gradient(115deg,#C0A062 0 6px,#D9BC7E 6px 12px,#A8823F 12px 18px)"></div><div class="nail" style="background:repeating-linear-gradient(115deg,#C0A062 0 6px,#D9BC7E 6px 12px,#A8823F 12px 18px)"></div></div>
-          <div class="set-body"><h3 data-es="Brillo dorado" data-en="Gold glitter">Brillo dorado</h3><p data-es="Dorado que captura la luz en cada movimiento. Para brillar sin pedir permiso." data-en="Gold that catches the light with every move. Shine without asking permission.">Dorado que captura la luz en cada movimiento. Para brillar sin pedir permiso.</p>
-          <div class="set-meta"><span data-es="2.5 hrs · desde $60" data-en="2.5 hrs · from $60">2.5 hrs · desde $60</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-        <article class="set-card">
-          <div class="set-visual" style="background:linear-gradient(160deg,#FBEDEF,#F7D9E0)"><span class="set-tag" data-es="Suave" data-en="Soft">Suave</span><div class="nail" style="background:linear-gradient(160deg,#F6C6D3,#EE9FB4)"></div><div class="nail" style="background:linear-gradient(160deg,#F6C6D3,#EE9FB4)"></div><div class="nail" style="background:linear-gradient(160deg,#F6C6D3,#EE9FB4)"></div></div>
-          <div class="set-body"><h3 data-es="Pétalo rosa" data-en="Rose petal">Pétalo rosa</h3><p data-es="Rosa pétalo, delicado y romántico. El set de las que saben." data-en="Rose petal pink, delicate and romantic. The set for those who know.">Rosa pétalo, delicado y romántico. El set de las que saben.</p>
-          <div class="set-meta"><span data-es="2 hrs · desde $45" data-en="2 hrs · from $45">2 hrs · desde $45</span><a href="https://ig.me/m/silvisalon.studio" target="_blank" rel="noopener" data-es="Reservar este diseño" data-en="Book this look">Reservar este diseño</a></div></div>
-        </article>
-      </div>
-    </div>
-    <div class="wrap roll-meta"><span class="roll-count" id="rollCount">01 / 08</span><div class="roll-bar"><i id="rollBar"></i></div><span class="roll-hint" data-es="Sigue bajando" data-en="Keep scrolling">Sigue bajando</span></div>
+<section class="wrap reveal">
+  <div class="kicker" data-es="Mi trabajo" data-en="My work">Mi trabajo</div>
+  <h2 data-es="Diseños que enamoran" data-en="Designs to fall for">Diseños que enamoran</h2>
+  <p class="sub" data-es="Cada set se diseña contigo: tu estilo, tus colores, tu momento." data-en="Every set is designed with you: your style, your colors, your moment.">Cada set se diseña contigo: tu estilo, tus colores, tu momento.</p>
+  <div class="gallery">
+    <div class="g-item style-tile st-yellow"><span class="serif" data-es="Amarillo almendra" data-en="Almond yellow">Amarillo almendra</span><small data-es="Set en gel" data-en="Gel set">Set en gel</small></div>
+    <div class="g-item style-tile st-red"><span class="serif" data-es="Rojo clásico" data-en="Classic red">Rojo clásico</span><small data-es="Set en gel" data-en="Gel set">Set en gel</small></div>
+    <div class="g-item style-tile st-caramel"><span class="serif" data-es="Tonos de otoño" data-en="Fall tones">Tonos de otoño</span><small data-es="Set de temporada" data-en="Seasonal set">Set de temporada</small></div>
+    <div class="g-quote"><div class="serif" data-es="“Deja tus manitos en mis manos.”" data-en="“Leave your little hands in my hands.”">“Deja tus manitos en mis manos.”</div><small>Silvi Salon</small></div>
   </div>
 </section>
 
@@ -510,36 +439,6 @@
   window.__rerender = function(){ markSwatches(); labName.textContent = shadeName(curShade); renderTags(); if (slotBook.style.display === 'block') renderResult(); };
   renderTags(); layoutReels();
   window.addEventListener('resize', layoutReels);
-</script>
-<script>
-  /* Rolling portfolio: vertical scroll moves the set row sideways */
-  (function(){
-    const sec = document.getElementById('portafolio');
-    const track = document.getElementById('rollTrack');
-    if (!sec || !track) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const count = document.getElementById('rollCount');
-    const bar = document.getElementById('rollBar');
-    const total = track.children.length;
-    let ticking = false;
-    function update(){
-      ticking = false;
-      const r = sec.getBoundingClientRect();
-      const dist = sec.offsetHeight - window.innerHeight;
-      if (dist <= 0) return;
-      const p = Math.min(1, Math.max(0, -r.top / dist));
-      const max = Math.max(0, track.scrollWidth - window.innerWidth);
-      track.style.transform = 'translateX(' + (-p * max) + 'px)';
-      if (bar) bar.style.width = (p * 100) + '%';
-      if (count) {
-        const idx = Math.min(total, Math.floor(p * total) + 1);
-        count.textContent = String(idx).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
-      }
-    }
-    window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-    window.addEventListener('resize', update);
-    update();
-  })();
 </script>
 </body>
 </html>
