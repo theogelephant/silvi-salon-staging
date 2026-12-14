@@ -117,7 +117,14 @@
   .reel-window{height:132px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:16px;position:relative;box-shadow:inset 0 10px 14px -10px rgba(46,38,34,.25), inset 0 -10px 14px -10px rgba(46,38,34,.25)}
   .reel-strip{transition-property:transform;transition-timing-function:cubic-bezier(.12,.65,.08,1)}
   .reel-cell{height:132px}
-  .reel-cell img{width:100%;height:100%;object-fit:cover}
+  .nail{width:50px;height:106px;border-radius:50% 50% 46% 46%/74% 74% 26% 26%;position:relative;border:1px solid rgba(46,38,34,.14);box-shadow:inset 0 -16px 20px -10px rgba(0,0,0,.38),inset 0 12px 16px -8px rgba(255,255,255,.5),inset 9px 0 14px -9px rgba(0,0,0,.22),inset -9px 0 14px -9px rgba(0,0,0,.22),0 12px 18px -10px rgba(46,38,34,.45)}
+  .nail::after{content:"";position:absolute;left:15%;top:5%;width:23%;height:56%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,0));filter:blur(1.5px);transform:rotate(5deg)}
+  .nail::before{content:"";position:absolute;left:20%;top:4%;width:34%;height:13%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,0));filter:blur(2px);z-index:2}
+  .nail-red{background:radial-gradient(120% 60% at 30% 10%,rgba(255,255,255,.45),rgba(255,255,255,0) 55%),linear-gradient(165deg,#F0564F,#C1272D 48%,#8E1B21)}
+  .nail-yellow{background:radial-gradient(120% 60% at 30% 10%,rgba(255,255,255,.55),rgba(255,255,255,0) 55%),linear-gradient(165deg,#F9DE8A,#F2C94C 48%,#DFA91F)}
+  .nail-cateye{background:linear-gradient(115deg,rgba(0,0,0,0) 34%,rgba(198,168,255,.65) 50%,rgba(0,0,0,0) 66%),radial-gradient(120% 60% at 30% 10%,rgba(255,255,255,.4),rgba(255,255,255,0) 55%),linear-gradient(165deg,#6D4C8C,#4B2E5F 50%,#2C1B3D)}
+  .nail-green{background:radial-gradient(circle at 62% 30%,rgba(255,255,255,.5) 0 4px,rgba(255,255,255,0) 6px),radial-gradient(circle at 38% 52%,rgba(255,255,255,.45) 0 3px,rgba(255,255,255,0) 5px),radial-gradient(circle at 68% 64%,rgba(255,255,255,.4) 0 3.5px,rgba(255,255,255,0) 5.5px),radial-gradient(circle at 30% 76%,rgba(255,255,255,.35) 0 2.5px,rgba(255,255,255,0) 4.5px),radial-gradient(120% 60% at 30% 10%,rgba(255,255,255,.4),rgba(255,255,255,0) 55%),linear-gradient(165deg,#97A468,#6B7248 50%,#49522F)}
+  .nail-caramel{background:radial-gradient(120% 60% at 30% 10%,rgba(255,255,255,.5),rgba(255,255,255,0) 55%),linear-gradient(165deg,#DFA55C,#B06A2C 50%,#7E4A1C)}
   .reel .hold-tag{margin-top:8px;font-size:10.5px;font-weight:600;letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
   .reel.locked .reel-window{outline:2px solid var(--gold);outline-offset:2px}
   .reel.locked .hold-tag{color:var(--rose)}
@@ -181,6 +188,7 @@
     .lever{display:none}
     .reel{width:62px}
     .reel-window,.reel-cell{height:104px}
+    .nail{width:40px;height:84px}
     .brand{font-size:17px}
     .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(46,38,34,.97);padding:12px 16px calc(12px + env(safe-area-inset-bottom));gap:10px}
     .mobile-bar a{flex:1;text-align:center;background:var(--rose);color:#fff;font-weight:700;padding:13px;border-radius:999px;font-size:15px}
@@ -350,11 +358,11 @@
 
   /* The five real sets */
   const SETS = [
-    { img: 'img/hero-red.jpg', dot: '#C1272D', es: 'Rojo clásico', en: 'Classic red', des: 'El rojo que nunca falla.', den: 'The red that never fails.' },
-    { img: 'img/yellow.jpg', dot: '#EDBE4F', es: 'Amarillo almendra', en: 'Almond yellow', des: 'Dulce, limpio, brillo espejo.', den: 'Sweet, clean, mirror shine.' },
-    { img: 'img/cateye.jpg', dot: '#5B3A6E', es: 'Cat eye', en: 'Cat eye', des: 'Magnético, cambia con la luz.', den: 'Magnetic, shifts with the light.' },
-    { img: 'img/green.jpg', dot: '#7A8450', es: 'Verde oliva', en: 'Olive green', des: 'Con gotas que parecen rocío.', den: 'With drops like morning dew.' },
-    { img: 'img/caramel.jpg', dot: '#C07F3E', es: 'Caramelo otoño', en: 'Fall caramel', des: 'Cálido, como el otoño.', den: 'Warm, just like fall.' }
+    { key: 'red', img: 'img/hero-red.jpg', dot: '#C1272D', es: 'Rojo clásico', en: 'Classic red', des: 'El rojo que nunca falla.', den: 'The red that never fails.' },
+    { key: 'yellow', img: 'img/yellow.jpg', dot: '#EDBE4F', es: 'Amarillo almendra', en: 'Almond yellow', des: 'Dulce, limpio, brillo espejo.', den: 'Sweet, clean, mirror shine.' },
+    { key: 'cateye', img: 'img/cateye.jpg', dot: '#5B3A6E', es: 'Cat eye', en: 'Cat eye', des: 'Magnético, cambia con la luz.', den: 'Magnetic, shifts with the light.' },
+    { key: 'green', img: 'img/green.jpg', dot: '#7A8450', es: 'Verde oliva', en: 'Olive green', des: 'Con gotas que parecen rocío.', den: 'With drops like morning dew.' },
+    { key: 'caramel', img: 'img/caramel.jpg', dot: '#C07F3E', es: 'Caramelo otoño', en: 'Fall caramel', des: 'Cálido, como el otoño.', den: 'Warm, just like fall.' }
   ];
   const setName = s => LANG === 'es' ? s.es : s.en;
   const setDesc = s => LANG === 'es' ? s.des : s.den;
@@ -389,7 +397,7 @@
       const reel = document.createElement('div');
       reel.className = 'reel';
       let cells = '';
-      for (let k = 0; k < 3; k++) SETS.forEach(s => { cells += '<div class="reel-cell"><img src="' + s.img + '" alt="' + s.es + '"></div>'; });
+      for (let k = 0; k < 3; k++) SETS.forEach(s => { cells += '<div class="reel-cell"><div class="nail nail-' + s.key + '"></div></div>'; });
       reel.innerHTML = '<div class="reel-window"><div class="reel-strip">' + cells + '</div></div><div class="hold-tag"></div>';
       reelsEl.appendChild(reel);
       const st = { el: reel, strip: reel.querySelector('.reel-strip'), idx: r % N, locked: false };
